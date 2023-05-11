@@ -1,4 +1,4 @@
-Due to different standards between different mobile operating systems and desktop, our sizing scale naming differs between iOS and Android and Desktop. Our sizing standard scale uses numbers based on the actual icon size:
+Due to different standards between different mobile operating systems and desktop, our sizing scale naming structure differs between iOS and Android and Desktop. Our sizing standard scale uses numbers based on the actual icon size:
 - 8
 - 16
 - 20
