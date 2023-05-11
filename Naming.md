@@ -1,4 +1,4 @@
-Due to different standards between different mobile operating systems and desktop, our sizing scale, and consequently our icon naming structure, differ between iOS, Android, and Desktop. See [Sizing](https://github.com/FirefoxUX/acorn-icons/wiki/Sizing) for more details.
+Due to different standards between different mobile operating systems and desktop, our sizing scale structure, and consequently our icon naming structure, differ between iOS, Android, and Desktop. See [Sizing](https://github.com/FirefoxUX/acorn-icons/wiki/Sizing) for more details.
 
 This is the format of Android icon names:
 ic_icon_name_size.xml (e.g. ic_update_circle_24.xml)
