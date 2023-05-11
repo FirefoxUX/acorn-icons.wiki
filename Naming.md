@@ -1,0 +1,10 @@
+Due to different standards between different mobile operating systems and desktop, our sizing scale naming differs between iOS and Android and Desktop. See [Sizing](https://github.com/FirefoxUX/acorn-icons/wiki/Sizing).
+
+This is the format of Android icon names:
+ic_icon_name_size.xml (e.g. ic_update_circle_24.xml)
+
+This is the format of desktop icon names:
+icon-name-size.svg (e.g. update-circle-24.svg)
+
+This is the format of iOS icon names:
+iconNameSize.pdf (e.g. updateCircleLarge.pdf)
