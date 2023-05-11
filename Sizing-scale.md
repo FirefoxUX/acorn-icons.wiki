@@ -6,7 +6,7 @@ Coming soon.
 ## Mobile
 
 ### Android
-On Android, our sizing standard scale uses numbers based on the actual icon size:
+On Android, our sizing scale uses numbers based on the actual icon size:
 - 8
 - 16
 - 20
