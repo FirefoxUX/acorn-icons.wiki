@@ -1,4 +1,4 @@
-Our file naming convention differs between file formats due to different file naming conventions between Firefox mobile and desktop codebase.
+Our file naming convention differs between file formats due to different file naming conventions between Firefox desktop and mobile codebase.
 
 Navigate to ["Sizing scale"](https://github.com/FirefoxUX/acorn-icons/wiki/Sizing-scale) to learn more about our sizing scale.
 
