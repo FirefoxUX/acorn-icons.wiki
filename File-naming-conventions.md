@@ -1,6 +1,6 @@
-Due to different file naming conventions between different mobile and desktop teams, our file naming convention differ between iOS, Android, and Desktop.
+Our file naming convention differs between file formats due to different file naming conventions between Firefox mobile and desktop codebase.
 
-Navigate to ["Sizing scale"](https://github.com/FirefoxUX/acorn-icons/wiki/Sizing-scale) to learn more about our sizing scale structure.
+Navigate to ["Sizing scale"](https://github.com/FirefoxUX/acorn-icons/wiki/Sizing-scale) to learn more about our sizing scale.
 
 ## Desktop
 This is the format of desktop icon names:
