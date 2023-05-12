@@ -12,10 +12,10 @@ The default size for mobile icons is 24x24.
 
 ### Android
 On Android, our sizing scale uses numbers based on the actual icon size:
-- 8
-- 16
-- 20
-- 24
+- 8 (8x8)
+- 16 (16x16)
+- 20 (20x20)
+- 24 (24x24)
 
 ### iOS
 iOS’s sizing scale uses words instead:
