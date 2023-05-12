@@ -1,4 +1,4 @@
-Due to different standards between different mobile operating systems and desktop, our sizing scale structure, and consequently our icon naming structure, differ between iOS, Android, and Desktop. See [Sizing](https://github.com/FirefoxUX/acorn-icons/wiki/Sizing) for more details.
+Due to different file naming conventions between different mobile and desktop teams, our sizing scale structure, and consequently our icon naming structure, differ between iOS, Android, and Desktop. Navigate to [Sizing Scale](https://github.com/FirefoxUX/acorn-icons/wiki/Sizing-scale) to learn more about our sizing scale structure.
 
 ## Desktop
 This is the format of desktop icon names:
