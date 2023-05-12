@@ -1,6 +1,6 @@
 Acorn Icons come in a few different sizes based on the context they are used within Firefox. Note that for that reason, not all icons come in all sizing options.
 
-Additionally, due to different file naming conventions between different mobile and desktop teams, Acorn Icon's sizing scale naming convention will differ between formats. Navigate to ["File naming conventions"](https://github.com/FirefoxUX/acorn-icons/wiki/File-naming-conventions) to read more about our file naming conventions.
+Additionally, due to different file naming conventions between different mobile and desktop teams, Acorn Icon's sizing scale naming convention will differ between formats. Navigate to ["File naming conventions"](https://github.com/FirefoxUX/acorn-icons/wiki/File-naming-conventions) to learn more about our file naming conventions.
 
 ## Desktop
 The default size for desktop icons is 16x16.
