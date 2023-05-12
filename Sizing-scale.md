@@ -1,9 +1,12 @@
 Due to different standards between different mobile operating systems and desktop, our sizing scale naming structure differs between iOS and Android and Desktop.
 
 ## Desktop
-Coming soon.
+The default size for desktop icons is 16x16.
+
+More guidelines coming soon when we release desktop icons.
 
 ## Mobile
+The default size for mobile icons is 24x24.
 
 ### Android
 On Android, our sizing scale uses numbers based on the actual icon size:
