@@ -6,10 +6,11 @@ Navigate to ["Sizing scale"](https://github.com/FirefoxUX/acorn-icons/wiki/Sizin
 This is the format of desktop icon names:
 `[name]-size.svg` (e.g. `update-circle-24.svg`)
 
-## Android
+## Mobile
+### Android
 This is the format of Android icon names:
 `ic_[name]_size.xml` (e.g. `ic_update_circle_24.xml`)
 
-## iOS
+### iOS
 This is the format of iOS icon names:
 `[name]Size.pdf` (e.g. `updateCircleLarge.pdf`)
