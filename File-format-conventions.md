@@ -1,5 +1,5 @@
 ## All types
-* Format the code.
+* Format the code in Android Studio.
 * Optimize and compress SVGs with [SVGO](https://github.com/svg/svgo).
 * Add a newline (empty line) to the end of each file.
 
